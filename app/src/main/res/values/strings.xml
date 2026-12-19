@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">STUDIO LOIN GR</string>
+    <string name="tagline">Offline HTML &amp; ZIP to APK converter</string>
+
+    <string name="import_html">Import HTML</string>
+    <string name="import_html_sub">A single .html file</string>
+    <string name="import_zip">Import ZIP</string>
+    <string name="import_zip_sub">A full website or web app (.zip)</string>
+    <string name="importing">Reading and scanning files…</string>
+    <string name="err_not_html">Please choose a .html or .htm file.</string>
+    <string name="err_io">Could not read the file: %1$s</string>
+
+    <string name="generated_apps">Generated apps</string>
+    <string name="no_apps">No apps yet. Import a file to build your first APK.</string>
+    <string name="history">History</string>
+    <string name="no_history">No conversions yet.</string>
+    <string name="hist_ok">Success</string>
+    <string name="hist_fail">Failed</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+    <string name="back">Back</string>
+    <string name="install">Install</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+
+    <string name="project_title">New app</string>
+    <string name="project_entry">Entry page: %1$s</string>
+    <string name="project_files">%1$s files · %2$s</string>
+    <string name="scan_title">Scan results</string>
+    <string name="no_issues">No problems found.</string>
+    <string name="fix_errors">Fix the errors above, then import again.</string>
+
+    <string name="issue_NO_HTML">No HTML file was found in this package.</string>
+    <string name="issue_EMPTY">The file is empty.</string>
+    <string name="issue_BAD_ZIP">This is not a valid ZIP file (%1$s).</string>
+    <string name="issue_UNSAFE_PATH">Unsafe path inside the ZIP was rejected: %1$s</string>
+    <string name="issue_TOO_LARGE">The content exceeds the 1 GB limit.</string>
+    <string name="issue_TOO_MANY_FILES">Too many files (limit 20000).</string>
+    <string name="issue_NO_INDEX">No index.html found. %1$s will be used as the start page.</string>
+    <string name="issue_MULTI_INDEX">Several index files at the same level (%1$s). The first one is used.</string>
+    <string name="issue_MISSING_REF">Missing file: %1$s</string>
+    <string name="issue_CASE_MISMATCH">Letter-case mismatch, the file will not load on Android: %1$s</string>
+    <string name="issue_OUTSIDE_ROOT">Reference points outside the app folder: %1$s</string>
+    <string name="issue_REMOTE_REF">Uses online resources (%1$s). Conversion is offline, but the app needs internet for these.</string>
+    <string name="issue_SERVER_FILES">%1$s server-side files (PHP/ASP/JSP) cannot run inside an app.</string>
+    <string name="issue_FILES_OUTSIDE_ROOT">%1$s files outside the start-page folder will not be included.</string>
+    <string name="issue_MORE_ISSUES">…and %1$s more warnings.</string>
+
+    <string name="sec_app">App settings</string>
+    <string name="f_name">App name</string>
+    <string name="f_pkg">Package name</string>
+    <string name="f_vname">Version name</string>
+    <string name="f_vcode">Version code</string>
+    <string name="f_icon">App icon</string>
+    <string name="icon_default">Default icon (LOIN GR)</string>
+    <string name="icon_custom">Custom image selected</string>
+    <string name="icon_pick">Choose image</string>
+    <string name="icon_reset">Reset</string>
+    <string name="err_NAME">Enter an app name (up to 60 characters).</string>
+    <string name="err_PACKAGE">Invalid package name. Use lowercase English letters, digits and underscores, for example com.mycompany.myapp</string>
+    <string name="err_VERSION_NAME">Invalid version name, for example 1.0.0</string>
+    <string name="err_VERSION_CODE">Version code must be a whole number, 1 or more.</string>
+
+    <string name="sec_display">Display and behavior</string>
+    <string name="f_orientation">Screen orientation</string>
+    <string name="o_portrait">Portrait</string>
+    <string name="o_landscape">Landscape</string>
+    <string name="o_auto">Auto rotation</string>
+    <string name="f_fullscreen">Fullscreen</string>
+    <string name="f_status">Show status bar</string>
+    <string name="f_nav">Show navigation bar</string>
+    <string name="f_keepon">Keep screen on</string>
+    <string name="f_internet">Allow internet access</string>
+    <string name="f_back">Back button</string>
+    <string name="b_history">Go back in pages</string>
+    <string name="b_exit">Exit immediately</string>
+    <string name="b_double">Press twice to exit</string>
+    <string name="b_disabled">Disabled</string>
+    <string name="exit_toast">Press back again to exit</string>
+    <string name="build_apk">Build APK</string>
+
+    <string name="building">Building APK…</string>
+    <string name="stage_prepare">Preparing…</string>
+    <string name="stage_icons">Processing icon…</string>
+    <string name="stage_manifest">Writing manifest…</string>
+    <string name="stage_assets">Packing web files…</string>
+    <string name="stage_finalize">Aligning package…</string>
+    <string name="stage_sign">Signing (v1 + v2)…</string>
+    <string name="stage_verify">Verifying signature and package…</string>
+    <string name="stage_export">Saving a copy to Downloads…</string>
+    <string name="build_done">APK is ready</string>
+    <string name="saved_to">Saved to: %1$s</string>
+    <string name="verified_note">Verified: signature (v1 + v2), alignment, and Android\'s own package parser.</string>
+    <string name="install_hint">Android may ask you to allow installing apps from STUDIO LOIN GR.</string>
+    <string name="new_conversion">New conversion</string>
+    <string name="build_failed">Conversion failed</string>
+    <string name="build_failed_note">No APK was produced. Details:</string>
+    <string name="edit_settings">Edit settings</string>
+
+    <string name="s_prefix">Default package prefix</string>
+    <string name="s_export">Also save a copy in Downloads</string>
+    <string name="s_key">Signing key</string>
+    <string name="s_key_desc">Every app is signed with this key, created on this phone. Keep a backup: updating an app you already installed requires the same key.</string>
+    <string name="s_key_fp">SHA-256: %1$s</string>
+    <string name="s_key_none">Not created yet. It is created automatically on the first build.</string>
+    <string name="s_key_export">Export key</string>
+    <string name="s_key_import">Import key</string>
+    <string name="s_key_exported">Key exported.</string>
+    <string name="s_key_imported">Key imported.</string>
+    <string name="s_key_bad">The operation failed or the key file is invalid.</string>
+    <string name="s_clear">Clear temporary files</string>
+    <string name="s_cleared">Temporary files cleared.</string>
+
+    <string name="about_version">Version %1$s</string>
+    <string name="about_text">STUDIO LOIN GR imports an HTML file or a ZIP of a web project and builds a real, signed Android APK, entirely offline on this phone. No server and no subscription.</string>
+    <string name="about_how">How it works</string>
+    <string name="about_how_body">1) The app carries a small runner app (a WebView shell).\n2) Your files are extracted, checked and packed into it.\n3) Package name, label, version and icon are written into its compiled manifest.\n4) The APK is aligned, signed (v1 + v2) with a key created on this phone, then verified. It is offered only if Android itself can read it.</string>
+    <string name="about_limits">Technical limits</string>
+    <string name="about_limits_body">• Apps are WebView wrappers: HTML, CSS, JavaScript, images, fonts and audio/video work. PHP or any server code does not.\n• Camera, microphone and location requests from the page are not enabled.\n• Online resources (CDN links) load only when the phone is online.\n• Apps are signed with this phone\'s key. Back it up in Settings, otherwise you cannot update apps you installed earlier.\n• Play Protect may warn about apps from unknown sources.\n• These APKs are for direct installation, not ready for Google Play.</string>
+</resources>

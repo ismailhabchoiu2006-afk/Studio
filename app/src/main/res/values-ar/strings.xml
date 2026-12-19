@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">STUDIO LOIN GR</string>
+    <string name="tagline">محوّل HTML وZIP إلى APK دون اتصال</string>
+
+    <string name="import_html">Import HTML</string>
+    <string name="import_html_sub">ملف .html منفرد</string>
+    <string name="import_zip">Import ZIP</string>
+    <string name="import_zip_sub">موقع أو تطبيق ويب كامل (.zip)</string>
+    <string name="importing">جارٍ قراءة الملفات وفحصها…</string>
+    <string name="err_not_html">اختر ملف .html أو .htm</string>
+    <string name="err_io">تعذّرت قراءة الملف: %1$s</string>
+
+    <string name="generated_apps">التطبيقات التي تم إنشاؤها</string>
+    <string name="no_apps">لا توجد تطبيقات بعد. استورد ملفاً لإنشاء أول APK.</string>
+    <string name="history">سجل التحويلات</string>
+    <string name="no_history">لا توجد تحويلات بعد.</string>
+    <string name="hist_ok">نجح</string>
+    <string name="hist_fail">فشل</string>
+    <string name="settings">الإعدادات</string>
+    <string name="about">حول</string>
+    <string name="back">رجوع</string>
+    <string name="install">تثبيت</string>
+    <string name="share">مشاركة</string>
+    <string name="delete">حذف</string>
+
+    <string name="project_title">تطبيق جديد</string>
+    <string name="project_entry">الصفحة الرئيسية: %1$s</string>
+    <string name="project_files">%1$s ملف · %2$s</string>
+    <string name="scan_title">نتيجة الفحص</string>
+    <string name="no_issues">لم يُعثر على مشاكل.</string>
+    <string name="fix_errors">عالج الأخطاء أعلاه ثم أعد الاستيراد.</string>
+
+    <string name="issue_NO_HTML">لا يوجد أي ملف HTML في هذه الحزمة.</string>
+    <string name="issue_EMPTY">الملف فارغ.</string>
+    <string name="issue_BAD_ZIP">هذا ليس ملف ZIP صالحاً (%1$s).</string>
+    <string name="issue_UNSAFE_PATH">تم رفض مسار غير آمن داخل ZIP: %1$s</string>
+    <string name="issue_TOO_LARGE">المحتوى يتجاوز الحد الأقصى (1 غيغابايت).</string>
+    <string name="issue_TOO_MANY_FILES">عدد الملفات كبير جداً (الحد 20000).</string>
+    <string name="issue_NO_INDEX">لم يوجد index.html. سيُستخدم %1$s كصفحة بداية.</string>
+    <string name="issue_MULTI_INDEX">عدة ملفات index في نفس المستوى (%1$s). سيُستخدم الأول.</string>
+    <string name="issue_MISSING_REF">ملف مفقود: %1$s</string>
+    <string name="issue_CASE_MISMATCH">اختلاف في حالة الأحرف، لن يُحمَّل الملف على أندرويد: %1$s</string>
+    <string name="issue_OUTSIDE_ROOT">مرجع يشير إلى خارج مجلد التطبيق: %1$s</string>
+    <string name="issue_REMOTE_REF">يستخدم موارد من الإنترنت (%1$s). التحويل لا يحتاج إنترنت، لكن التطبيق سيحتاجه لهذه الموارد.</string>
+    <string name="issue_SERVER_FILES">%1$s ملفات خادم (PHP/ASP/JSP) لا يمكن تشغيلها داخل التطبيق.</string>
+    <string name="issue_FILES_OUTSIDE_ROOT">%1$s ملفات خارج مجلد الصفحة الرئيسية لن تُضمَّن.</string>
+    <string name="issue_MORE_ISSUES">…و%1$s تحذيرات أخرى.</string>
+
+    <string name="sec_app">إعدادات التطبيق</string>
+    <string name="f_name">اسم التطبيق</string>
+    <string name="f_pkg">اسم الحزمة (Package)</string>
+    <string name="f_vname">اسم الإصدار</string>
+    <string name="f_vcode">رقم الإصدار</string>
+    <string name="f_icon">أيقونة التطبيق</string>
+    <string name="icon_default">الأيقونة الافتراضية (LOIN GR)</string>
+    <string name="icon_custom">تم اختيار صورة مخصصة</string>
+    <string name="icon_pick">اختيار صورة</string>
+    <string name="icon_reset">إعادة</string>
+    <string name="err_NAME">أدخل اسماً للتطبيق (حتى 60 حرفاً).</string>
+    <string name="err_PACKAGE">اسم الحزمة غير صالح. استخدم أحرفاً إنجليزية صغيرة وأرقاماً وشرطة سفلية، مثل com.mycompany.myapp</string>
+    <string name="err_VERSION_NAME">اسم الإصدار غير صالح، مثل 1.0.0</string>
+    <string name="err_VERSION_CODE">رقم الإصدار يجب أن يكون عدداً صحيحاً 1 أو أكبر.</string>
+
+    <string name="sec_display">العرض والسلوك</string>
+    <string name="f_orientation">اتجاه الشاشة</string>
+    <string name="o_portrait">عمودي</string>
+    <string name="o_landscape">أفقي</string>
+    <string name="o_auto">تدوير تلقائي</string>
+    <string name="f_fullscreen">ملء الشاشة</string>
+    <string name="f_status">إظهار شريط الحالة</string>
+    <string name="f_nav">إظهار شريط التنقل</string>
+    <string name="f_keepon">منع إطفاء الشاشة</string>
+    <string name="f_internet">السماح بالوصول إلى الإنترنت</string>
+    <string name="f_back">زر الرجوع</string>
+    <string name="b_history">الرجوع بين الصفحات</string>
+    <string name="b_exit">خروج مباشر</string>
+    <string name="b_double">اضغط مرتين للخروج</string>
+    <string name="b_disabled">معطّل</string>
+    <string name="exit_toast">اضغط رجوع مرة أخرى للخروج</string>
+    <string name="build_apk">إنشاء APK</string>
+
+    <string name="building">جارٍ إنشاء APK…</string>
+    <string name="stage_prepare">جارٍ التحضير…</string>
+    <string name="stage_icons">معالجة الأيقونة…</string>
+    <string name="stage_manifest">كتابة المانيفست…</string>
+    <string name="stage_assets">تعبئة ملفات الويب…</string>
+    <string name="stage_finalize">محاذاة الحزمة…</string>
+    <string name="stage_sign">التوقيع (v1 + v2)…</string>
+    <string name="stage_verify">التحقق من التوقيع والحزمة…</string>
+    <string name="stage_export">حفظ نسخة في التنزيلات…</string>
+    <string name="build_done">APK جاهز</string>
+    <string name="saved_to">حُفظ في: %1$s</string>
+    <string name="verified_note">تم التحقق: التوقيع (v1 + v2) والمحاذاة وقراءة الحزمة بواسطة أندرويد نفسه.</string>
+    <string name="install_hint">قد يطلب أندرويد السماح بتثبيت التطبيقات من STUDIO LOIN GR.</string>
+    <string name="new_conversion">تحويل جديد</string>
+    <string name="build_failed">فشل التحويل</string>
+    <string name="build_failed_note">لم يُنتَج أي APK. التفاصيل:</string>
+    <string name="edit_settings">تعديل الإعدادات</string>
+
+    <string name="s_prefix">بادئة اسم الحزمة الافتراضية</string>
+    <string name="s_export">حفظ نسخة في التنزيلات أيضاً</string>
+    <string name="s_key">مفتاح التوقيع</string>
+    <string name="s_key_desc">كل التطبيقات تُوقَّع بهذا المفتاح المُنشأ على هاتفك. احتفظ بنسخة احتياطية: تحديث تطبيق مثبّت يتطلب نفس المفتاح.</string>
+    <string name="s_key_fp">SHA-256: %1$s</string>
+    <string name="s_key_none">لم يُنشأ بعد. يُنشأ تلقائياً عند أول تحويل.</string>
+    <string name="s_key_export">تصدير المفتاح</string>
+    <string name="s_key_import">استيراد مفتاح</string>
+    <string name="s_key_exported">تم تصدير المفتاح.</string>
+    <string name="s_key_imported">تم استيراد المفتاح.</string>
+    <string name="s_key_bad">فشلت العملية أو أن ملف المفتاح غير صالح.</string>
+    <string name="s_clear">مسح الملفات المؤقتة</string>
+    <string name="s_cleared">تم مسح الملفات المؤقتة.</string>
+
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_text">يستورد STUDIO LOIN GR ملف HTML أو ZIP لمشروع ويب ويبني منه تطبيق أندرويد APK حقيقياً وموقَّعاً، دون اتصال بالإنترنت وعلى هاتفك فقط. بلا خادم وبلا اشتراك.</string>
+    <string name="about_how">كيف يعمل</string>
+    <string name="about_how_body">1) يحمل التطبيق تطبيقاً صغيراً جاهزاً (غلاف WebView).\n2) تُستخرج ملفاتك وتُفحص وتُعبَّأ داخله.\n3) يُكتب اسم الحزمة والاسم والإصدار والأيقونة في مانيفسته المترجَم.\n4) تتم محاذاة APK وتوقيعه (v1 + v2) بمفتاح أُنشئ على هاتفك ثم التحقق منه. لا يُعرض إلا إذا استطاع أندرويد نفسه قراءته.</string>
+    <string name="about_limits">القيود التقنية</string>
+    <string name="about_limits_body">• التطبيقات الناتجة أغلفة WebView: تعمل HTML وCSS وJavaScript والصور والخطوط والصوت والفيديو. أما PHP وأي كود خادم فلا يعمل.\n• طلبات الكاميرا والميكروفون والموقع من الصفحة غير مفعّلة.\n• الموارد من الإنترنت (روابط CDN) تعمل فقط عند اتصال الهاتف.\n• التوقيع بمفتاح هذا الهاتف. احفظ نسخة منه من الإعدادات وإلا لن تستطيع تحديث تطبيقات ثبّتها سابقاً.\n• قد يحذّر Play Protect من تطبيقات المصادر غير المعروفة.\n• هذه APK للتثبيت المباشر وليست جاهزة للنشر على Google Play.</string>
+</resources>

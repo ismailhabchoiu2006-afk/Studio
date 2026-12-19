@@ -1,0 +1,38 @@
+name: Build STUDIO LOIN GR
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      # 1) Engine self-test on a plain JVM (ZIP alignment, manifest patching, certificate, importer)
+      - name: Engine self-test
+        run: |
+          pip install pillow
+          mkdir -p /tmp/cls
+          javac -d /tmp/cls app/src/main/java/com/loingr/studio/engine/*.java tools/selftest/EngineSelfTest.java
+          python3 tools/selftest/make_template.py /tmp/tpl_utf8.apk utf8
+          python3 tools/selftest/make_template.py /tmp/tpl_utf16.apk utf16
+          LC_ALL=C.UTF-8 java -Dfile.encoding=UTF-8 -cp /tmp/cls EngineSelfTest /tmp /tmp/enginetest
+
+      # 2) Real build: runner template first (automatic), then the converter app
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+      - name: Build debug APK
+        run: gradle --no-daemon :app:assembleDebug
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: STUDIO-LOIN-GR-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
